@@ -77,7 +77,7 @@ jobs:
 
   release:
     name: Release
-    needs: build
+    needs: [translations, build]
     permissions:
       contents: write
       actions: read
