@@ -13,7 +13,7 @@
 #include <gungame_progression>
 #define REQUIRE_PLUGIN
 
-#define PLUGIN_VERSION      "1.0.2"
+#define PLUGIN_VERSION      "1.0.3"
 
 #define CONFIG_FILE         "configs/gungame_progression.cfg"
 #define CHAT_PREFIX         "{green}[GG]{default} "
